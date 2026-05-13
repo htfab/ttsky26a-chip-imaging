@@ -1,0 +1,31 @@
+{
+  "name": "Tiny Tapeout Sky 26A",
+  "scale": 200,
+  "layers": [
+    {
+      "name": "GDS",
+      "URL": "ttsky26a-gds",
+      "width": 17940,
+      "height": 25940,
+      "tileSize": 512,
+      "imageSize": 32768
+    },
+    {
+      "name": "Local interconnect (LI)",
+      "URL": "ttsky26a-li",
+      "width": 17940,
+      "height": 25940,
+      "tileSize": 512,
+      "imageSize": 32768
+    },
+    {
+      "name": "Shuttle Map",
+      "URL": "ttsky26a-map",
+      "width": 17940,
+      "height": 25940,
+      "tileSize": 512,
+      "imageSize": 32768
+    }
+  ],
+  "links": "data/ttsky26a-links.json"
+}
